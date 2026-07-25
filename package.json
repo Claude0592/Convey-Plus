@@ -1,0 +1,11 @@
+{
+  "name": "conveyplus-social-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily AI flyer generation and social publishing for ConveyPlus",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
